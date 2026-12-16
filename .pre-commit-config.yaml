@@ -103,4 +103,4 @@ repos:
   - hooks:
       - id: 'cspell'
     repo: 'https://github.com/streetsidesoftware/cspell-cli'
-    rev: 'v10.7.0'
+    rev: 'v10.5.0'
