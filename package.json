@@ -47,7 +47,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@prettier/plugin-xml": "^3.4.2",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/ramda": "^0.32.0",
     "@vitest/coverage-v8": "^5.1.2",
     "cspell": "^10.7.0",
